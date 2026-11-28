@@ -1,0 +1,27 @@
+{
+  "name": "ma77er-beatmaker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DAW ligero / Beatmaker inspirado en el Channel Rack y Piano Roll de FL Studio, con síntesis procedural en Web Audio API.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9",
+    "vite": "^8.4.0"
+  }
+}
